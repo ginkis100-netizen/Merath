@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Merath.Lib/Merath.Lib.csproj" />
+  <Project Path="Merath.Mobile/Merath.Mobile.csproj" />
+</Solution>
